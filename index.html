@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vedran Ristić CV</title>
+<meta name="claude:search" content="A résumé for a senior SDET moving into full-stack and AI-assisted engineering. A bold name header and a coloured career timeline bar sit above skills, experience with dates in a left rail, side projects and education. Styled like a printed magazine page in red, ink and slate; prints cleanly to A4.">
+<meta name="description" content="Vedran Ristić — Senior SDET moving into full-stack engineering, building quality systems and tooling for AI-assisted development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4b5560,#a9b7bf);
+--red:#e3120b;--slate:light-dark(#2e6f8e,#7cb8d4);--panel:light-dark(#e9f0f3,#18262d);--rule:light-dark(#cfd8dd,#2b3b44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.page{max-width:1080px;margin:0 auto;padding:0 max(4vw,16px) 56px}
+header{position:relative;padding:44px 0 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 40px;align-items:end}
+header .tab{position:absolute;top:0;left:0;width:56px;height:10px;background:var(--red)}
+h1{font:700 clamp(38px,6vw,60px)/1.02 "Source Serif 4",Georgia,serif;margin:0;letter-spacing:-.01em}
+.role{font:600 clamp(17px,2.2vw,21px)/1.3 "Source Serif 4",Georgia,serif;color:var(--red);margin:8px 0 0}
+.contact{display:grid;gap:4px;color:var(--mute);font-size:14px;text-align:right}
+.contact a{text-decoration:none;border-bottom:1px solid var(--rule)}
+.lead{grid-column:1/-1;font-size:16.5px;line-height:1.55;max-width:80ch;margin:14px 0 0}
+.tl{padding:6px 0 10px}
+.bar{display:flex;height:30px;border-radius:2px;overflow:hidden}
+.bar div{display:flex;align-items:center;padding:0 8px;font-size:12px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden}
+.yrs{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:4px}
+h2{font:700 24px/1.1 "Source Serif 4",Georgia,serif;margin:30px 0 14px;padding-top:12px;border-top:2px solid var(--ink)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 32px}
+.skills h3{font:600 13px/1.2 Inter,sans-serif;color:var(--slate);margin:0 0 6px}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{background:var(--panel);padding:2px 8px;border-radius:2px;font-size:13.5px}
+.job{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0 32px;padding:16px 0;border-top:1px solid var(--rule)}
+.job:first-of-type{border-top:0;padding-top:0}
+.when{color:var(--mute);font-size:13.5px;line-height:1.4}
+.when b{display:block;font:700 18px/1.2 "Source Serif 4",Georgia,serif;color:var(--ink);margin-bottom:4px}
+.job h3{font:700 19px/1.25 "Source Serif 4",Georgia,serif;margin:0 0 4px}
+.job .sub{color:var(--mute);margin:0 0 8px}
+.client{background:var(--panel);padding:12px 16px 6px;margin:0 0 12px;break-inside:avoid}
+.client h4{font:600 15.5px/1.3 Inter,sans-serif;margin:0}
+.client h4 em{font-style:normal;font-weight:400;color:var(--mute)}
+.client p.sub{margin:2px 0 4px;font-size:13.5px}
+ul{margin:4px 0 8px;padding-left:18px}
+li{margin:4px 0}li::marker{color:var(--red)}
+strong{font-weight:600}
+code{font:500 .88em ui-monospace,Menlo,monospace;background:var(--bg);padding:0 3px;border-radius:2px}
+.n{color:var(--red);font-weight:600}
+.projs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px 32px}
+.proj h4{font:600 15.5px/1.3 Inter,sans-serif;margin:0}
+.proj small{color:var(--slate);font-size:13px;font-weight:500}
+.proj p{margin:3px 0 0}
+.edu{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline}
+.edu span{color:var(--mute)}
+.contact a.dl{color:var(--red);font-weight:600;border-color:var(--red)}
+@media screen and (max-width:760px){
+ header{grid-template-columns:minmax(0,1fr)}.contact{text-align:left}
+ .skills{grid-template-columns:minmax(0,1fr)}
+ .job{grid-template-columns:minmax(0,1fr)}.when{margin-bottom:8px}.when b{display:inline;margin-right:8px}
+}
+@media print{
+ :root{color-scheme:light}
+ @page{size:A4;margin:13mm 14mm}
+ body{font-size:12.5px;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .page{max-width:none;padding:0}
+ .dl{display:none}
+ header{padding-top:24px}
+ .lead{font-size:13.5px}
+ h1{font-size:44px}
+ h2{font-size:20px;margin-top:20px;break-after:avoid}
+ .job{grid-template-columns:150px minmax(0,1fr);gap:0 22px;padding:12px 0}
+ .job h3{font-size:16px}.when b{font-size:15px}
+ .client h4,.proj h4{font-size:13.5px}
+ .tags span{font-size:12px}
+ .client{break-inside:auto}
+ .proj,li,.client h4,.client p.sub{break-inside:avoid}
+ .client h4,.client p.sub{break-after:avoid}
+ .skills{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 22px}
+ .when{break-after:avoid}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+ <div class="tab"></div>
+ <div>
+  <h1>Vedran Ristić</h1>
+  <p class="role">Senior SDET, now full-stack · quality systems for AI-written code</p>
+ </div>
+ <div class="contact">
+  <span>vedran.ristic@saltsquare.io</span>
+  <a href="https://ba.linkedin.com/in/vedran-ristic-44847b187">linkedin.com/in/vedran-ristic-44847b187</a>
+  <span>Bosnia and Herzegovina · remote</span>
+  <a class="dl" href="https://vedran24r.github.io/Vedran-Ristic-CV.pdf">Download PDF</a>
+ </div>
+ <p class="lead">Seven years of API, web and mobile test automation, now shipping product code as well. I build what lets a team trust code that AI agents write: test strategy, CI gates, and Claude Code rules that agents and engineers follow alike. I lead SDET work, mentor juniors and usually take point in planning.</p>
+</header>
+
+<div class="tl">
+ <div class="bar" id="bar"></div>
+ <div class="yrs"><span>2019</span><span>2021</span><span>2023</span><span>2025</span><span>2027</span></div>
+</div>
+
+<h2>Skills</h2>
+<div class="skills" id="skills"></div>
+
+<h2>Experience</h2>
+
+<div class="job">
+ <div class="when"><b>SaltSquare</b>June 2024 – present<br>Consultancy · client and internal work</div>
+ <div>
+  <h3>Senior Software Development Engineer in Test</h3>
+
+  <div class="client">
+   <h4>PulseSync <em>· Apr – Nov 2026</em></h4>
+   <p class="sub">Healthcare claims fraud-detection platform, built mostly by AI agents · React, Postgres, AWS</p>
+   <ul>
+    <li>Designed the QA approach for agentic development (business-rule invariants, journey E2E, golden-dataset scoring regression, exploratory) as standards docs and Claude Code rules.</li>
+    <li>Built the Playwright/TypeScript framework: <span class="n">30+</span> invariants, <span class="n">16</span> journey specs. Three backend and DevOps engineers shipped tests in it without onboarding.</li>
+    <li>Ran destructive tests on ephemeral Testcontainers environments in GitHub Actions, in ~19 min on demand for any branch; added CI gates and CODEOWNERS routing that flag missing coverage on every PR.</li>
+    <li>Caught a silent scoring change before release that would have dropped <span class="n">102</span> fraud alerts.</li>
+    <li>Moved into full-stack and DevOps: <span class="n">290</span> merged PRs in 6 months, product-code share up from 40% to 86%. Led the Notification Service MVP (Postgres outbox, SES worker, no PHI in emails) and the scalability epic, cutting one analysis job from 10.8 to 3.6 min; shipped <span class="n">35</span> CI/CD and <span class="n">9</span> infra PRs across dev, demo and staging.</li>
+    <li>Work daily in Claude Code with MCP servers (Linear, GitHub, Chrome DevTools): AI-assisted triage of nightly failures, PR reviews, and several agent sessions in parallel.</li>
+    <li>Led research on the team's AI token use (~24k model calls a month) and cut the shared agent rules from 531 to 200 lines, with path-scoped rules and a session hand-off skill.</li>
+   </ul>
+  </div>
+
+  <div class="client">
+   <h4>US healthcare-data platform <em>· Oct 2026 – present</em></h4>
+   <p class="sub">FHIR APIs, HIPAA · AI-enablement consultant</p>
+   <ul>
+    <li>Running the Claude Code pilot for an SDET organisation with <span class="n">400+</span> repos: reusable agent rules, skills and hooks (PHI guard, test-output filter), plus security register, adoption plan and training.</li>
+   </ul>
+  </div>
+
+  <div class="client">
+   <h4>Pager Health <em>· Jun 2024 – Mar 2026</em></h4>
+   <p class="sub">AI-powered care navigation and wellbeing platform for health plans and employers</p>
+   <ul>
+    <li>Took regression automation past <span class="n">60%</span> coverage with Playwright/TypeScript, using screenshot assertions and codegen.</li>
+    <li>Built CI distributed across VMs so the full regression runs in an ephemeral environment on every deployment; standardised test plans and evidence-based release sign-off.</li>
+    <li>Reworked the standard page-object model around Playwright's quirks; tested the migration of environments to new infrastructure.</li>
+   </ul>
+  </div>
+
+  <div class="client">
+   <h4>Internal AI tooling <em>· built for SaltSquare engineers</em></h4>
+   <ul>
+    <li><strong>Claude Code starter kit</strong> — one command installs the basics, then Claude itself runs a guided <code>/setup</code>, asking before each optional part. Ships a secrets guard that blocks commands which would pull tokens or credentials into the AI's context, three permission presets on top of auto mode, and per-organisation Git identities.</li>
+    <li>Kit includes a <strong>client-laptop mode</strong>: fewer parts until the client approves them, and an offline pack that carries the kit and repositories as git bundles to machines that can't reach company GitHub.</li>
+    <li><strong>Agentic QA scaffold</strong> — documentation-as-code QA template for AI-native delivery. A <code>/qa-bootstrap</code> skill interviews the team, checks existing docs against the code and lands the first verified invariant and journey test; <code>/qa-new-spec</code> and <code>/qa-drift-check</code> keep specs, tests and docs in step. Dependency-free CI gates for spec links and docs sync, sharded Testcontainers E2E with Slack alerts, docs in Backstage TechDocs.</li>
+    <li><strong>Local AI for laptops</strong> — plug-and-play Ollama + OpenCode with Qwen models, so prompts containing patient data never leave the machine (~<span class="n">35</span> tokens/s on an M3 Pro).</li>
+    <li><strong>Keep Awake, Auto mode</strong> — macOS menu-bar tool that keeps the Mac awake only while Claude Code is working, so long agent runs finish with the lid closed.</li>
+   </ul>
+  </div>
+
+  <div class="client">
+   <h4>SDET guild and QA community</h4>
+   <ul>
+    <li><strong>In-house device farm</strong> — BrowserStack alternative on GADS + Appium using phones the company already owned: remote screens in the browser, CI runs from GitHub Actions on a self-hosted runner, an app-build library and per-client workspaces. First suite ran <span class="n">24/24</span> green on a real device; nothing bought.</li>
+    <li><strong>QA community of practice</strong> — merged the SDET guild into it and launched its docs (charter, onboarding, guides).</li>
+   </ul>
+  </div>
+ </div>
+</div>
+
+<div class="job">
+ <div class="when"><b>Softray Solutions</b>May 2022 – June 2024<br>Consultancy · three client engagements</div>
+ <div>
+  <h3>Software Development Engineer in Test</h3>
+
+  <div class="client">
+   <h4>Backend integration product <em>· API testing</em></h4>
+   <ul>
+    <li>Turned bare-bones templates into a Java/TestNG API automation framework for each product feature.</li>
+    <li>Set up Jenkins jobs to run UAT automation.</li>
+    <li>Watched Splunk and New Relic daily and turned what I found into bug reports.</li>
+    <li>Wrote and maintained MariaDB scripts that set up API test data.</li>
+   </ul>
+  </div>
+
+  <div class="client">
+   <h4>Framework overhaul <em>· Java, TestNG, Selenium, TestRail</em></h4>
+   <ul>
+    <li>Investigated the client's existing framework, which was complex, slow to automate in and had compatibility problems.</li>
+    <li>Built a separate utilities repository with a shared BasePage, BaseTest and project structure, and moved every feature repo onto it, cutting duplicated code and maintenance.</li>
+    <li>With DevOps, set up a job that published each new utilities JAR to S3, used as a versioned Maven repository.</li>
+    <li>On my own initiative, introduced REST Assured for test setup and data changes, which cut execution time and made tests more stable.</li>
+   </ul>
+  </div>
+
+  <div class="client">
+   <h4>New regression framework <em>· Kotlin, TestNG, Selenium, GraphQL</em></h4>
+   <ul>
+    <li>Brought in when the client added automated testing to the scope: analysed their testing strategy and how it was implemented.</li>
+    <li>Built a regression framework from scratch in Kotlin with TestNG and Selenium, chosen for readability and because the client could easily hire for that stack later.</li>
+    <li>Developed a GraphQL API library for test data, making tests more reliable and independent of shared data.</li>
+   </ul>
+  </div>
+ </div>
+</div>
+
+<div class="job">
+ <div class="when"><b>Personify Health</b>August 2020 – May 2022<br>formerly Virgin Pulse</div>
+ <div>
+  <h3>Software Development Engineer in Test</h3>
+  <p class="sub">Employee wellbeing platform with web and iOS/Android apps</p>
+  <ul>
+   <li>Wrote test automation in Kotlin with Cucumber, Selenium and Appium on TestNG.</li>
+   <li>Built parallel API test suites using both Cucumber and TestNG data providers.</li>
+   <li>Wrote cross-browser web UI tests in Selenium, and Appium UI tests for the Android and iOS apps.</li>
+   <li>Created and maintained test jobs and schedules: Jenkins for mobile, TeamCity for web UI, and GitLab CI for feature-specific API tests.</li>
+   <li>Defined test cases in Zephyr and Cucumber.</li>
+   <li>Covered SRE monitoring on the side, in New Relic and Kibana.</li>
+  </ul>
+ </div>
+</div>
+
+<div class="job">
+ <div class="when"><b>ECHO Technology Solutions</b>December 2019 – February 2020</div>
+ <div>
+  <h3>Salesforce Developer</h3>
+  <ul>
+   <li>Worked as a full-stack Salesforce web developer.</li>
+   <li>Built web components with Lightning Web Components and JavaScript on the front end, and Apex and SOQL on the back end.</li>
+  </ul>
+ </div>
+</div>
+
+<h2>Side projects</h2>
+<div class="projs">
+ <div class="proj"><h4>Switchboard</h4><small>Node.js · tmux · Tailscale</small><p>Control room for many parallel Claude Code sessions: status and context use on one page, voice dispatcher, phone view.</p></div>
+ <div class="proj"><h4>Pocket Sessions</h4><small>PWA · self-hosted</small><p>Watch, reply to and approve AI sessions from a phone by voice, no relay server. Shipped in the team starter kit.</p></div>
+ <div class="proj"><h4>Local LLMs</h4><small>llama.cpp · Ollama · OpenCode</small><p>Gemma 26B on a 16 GB GPU, driven by OpenCode, for private and offline agent work.</p></div>
+ <div class="proj"><h4>Homelab</h4><small>Linux · Tailscale · self-hosting</small><p>Mac, Windows and Linux on one private network with self-hosted photo and media servers, all as plain runbooks.</p></div>
+ <div class="proj"><h4>Game development</h4><small>Unreal Engine 5 · C++</small><p>Solo open-world survival game, in vertical slice.</p></div>
+</div>
+
+<h2>Education</h2>
+<p class="edu"><strong>College of Computing and Business Communication Empirica</strong><span>2016 – 2021</span></p>
+</div>
+
+<script>
+{
+ const start=2019.9,end=2027,span=end-start;
+ const roles=[
+  {l:'',a:2019.92,b:2020.15,c:'#f28c28',t:'ECHO Technology Solutions'},
+  {l:'',a:2020.15,b:2020.6,c:'transparent',t:''},
+  {l:'Personify Health',a:2020.6,b:2022.4,c:'#2e6f8e'},
+  {l:'Softray',a:2022.4,b:2024.45,c:'#b0307a'},
+  {l:'SaltSquare',a:2024.45,b:2027,c:'#e3120b'}
+ ];
+ document.getElementById('bar').innerHTML=roles.map(r=>`<div style="width:${((r.b-r.a)/span*100).toFixed(2)}%;background:${r.c}" title="${r.t??r.l}">${r.l}</div>`).join('');
+ const sk=[
+  ['Test automation',['Playwright','Selenium','Appium','Cucumber','TestNG','REST Assured','Testcontainers','WebdriverIO']],
+  ['Languages',['TypeScript','JavaScript','Kotlin','Java','C#','SQL']],
+  ['AI engineering',['Claude Code','MCP servers','agent rules & hooks','local LLMs','OpenCode']],
+  ['CI/CD & cloud',['GitHub Actions','Jenkins','GitLab CI','TeamCity','Docker','AWS']],
+  ['Observability',['New Relic','Splunk','Kibana']],
+  ['Test management',['Linear','TestRail','Zephyr','Qase','BrowserStack']]
+ ];
+ document.getElementById('skills').innerHTML=sk.map(([t,xs])=>`<div><h3>${t}</h3><div class="tags">${xs.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
